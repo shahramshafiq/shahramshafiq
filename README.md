@@ -6,7 +6,7 @@
 
 Computer Science student at FAST NUCES Islamabad. I build AI systems end to end: the models, the backends, the evaluation and the interface around them.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-the--shahram--file-111827?style=flat-square&logo=vercel&logoColor=white)](https://the-shahram-file.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-shahramshafiq.me-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://shahramshafiq.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shahramshafiq-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahramshafiq/)
 [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shahramshafiqgoraya4363@gmail.com)
 
